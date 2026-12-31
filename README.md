@@ -319,6 +319,9 @@ you can tell at a glance which treatment a file needs.
 
 ## Troubleshooting
 
+If files appear in the menu but both thumbnails and playback are blank on
+**XNO-P202-M1-260B13** firmware, see the [tested FFmpeg compatibility recipe](docs/xno-p202-m1-260b13.md).
+
 | Symptom | Likely cause | Fix |
 |---|---|---|
 | `error: 'ffmpeg' cannot draw thumbnail labels: no 'drawtext' filter` | ffmpeg was built without `drawtext` | install an ffmpeg build with libfreetype, point `--ffmpeg` at one, or pass `--no-label` |
